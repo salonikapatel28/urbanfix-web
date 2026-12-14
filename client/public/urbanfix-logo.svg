@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 72">
+  <!-- Blue rounded square icon -->
+  <rect x="0" y="0" width="66" height="66" rx="13" fill="#2563eb"/>
+
+  <!-- White bracket shape: left vertical bar -->
+  <rect x="15" y="13" width="8" height="40" rx="3" fill="white"/>
+
+  <!-- White top horizontal bar -->
+  <rect x="15" y="13" width="30" height="8" rx="3" fill="white"/>
+
+  <!-- White middle horizontal bar -->
+  <rect x="15" y="29" width="22" height="7" rx="3" fill="white"/>
+
+  <!-- White rounded square at bottom-right (open handle / bracket end) -->
+  <rect x="34" y="37" width="14" height="14" rx="5" fill="white"/>
+  <!-- Blue cutout inside that square to make it a ring/bracket -->
+  <rect x="38" y="41" width="6" height="6" rx="2" fill="#2563eb"/>
+
+  <!-- Wordmark -->
+  <!-- URBAN — regular weight -->
+  <text
+    x="78" y="46"
+    font-family="'Segoe UI',Arial,sans-serif"
+    font-size="26"
+    font-weight="400"
+    letter-spacing="1.5"
+    fill="#2563eb"
+  >URBAN</text>
+  <!-- FIX — heavy weight, same baseline -->
+  <text
+    x="162" y="46"
+    font-family="'Segoe UI',Arial,sans-serif"
+    font-size="26"
+    font-weight="800"
+    letter-spacing="1.5"
+    fill="#2563eb"
+  >FIX</text>
+</svg>
